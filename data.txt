@@ -1,0 +1,4 @@
+AI stands for Artificial Intelligence.
+It is used in automation and machine learning.
+React is a JavaScript library for building UI.
+Shreya is an girl
